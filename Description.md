@@ -1,4 +1,10 @@
-# SeatScout: Event Recommendation System
+# Event Recommendation System (SeatScout)
+
+- **Source:** [LeetCode – Event Recommendation System](https://leetcode.com/project/?detail=event-campaigns)
+- **Language:** Python 3.11
+- **Mode:** Debugging
+- **Time Limit:** 60 min
+- **AI Agent:** Allowed
 
 ## Background
 
@@ -14,11 +20,9 @@ SeatScout builds event recommendation campaigns from small, reusable rules. Sinc
 
 Fix the rules and the recommender so every rule matches its definition, rules stay correct when combined or reused, and results follow the campaign's tiers, limit, and fallback.
 
-This is an **AI Coding** task: you work with a coding agent, and how you direct and verify its changes is part of the assessment.
-
 ## What This Problem Tests
 
-- **AI collaboration**: directing and verifying an agent
-- **Debugging** against written requirements
-- **Composable design** and stateless rules
-- **Time windows** and boundary values
+- AI collaboration: directing and verifying an agent
+- Debugging against written requirements
+- Composable design and stateless rules
+- Time windows and boundary values
