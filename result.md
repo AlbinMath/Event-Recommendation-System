@@ -1,6 +1,7 @@
 # SeatScout: Event Recommendation System — Assessment Result
 
 **Source**: [Event Recommendation System (LeetCode Project)](https://leetcode.com/project/?detail=event-campaigns)  
+**Report**: [Assessment Report (LeetCode)](https://leetcode.com/project/event-campaigns/report/ooiv87/)  
 **Runtime**: Python 3.11  
 **Submitted**: Dec 01, 2026 19:20  
 **Time Spent**: 55m 57s (5 agent exchanges)  
